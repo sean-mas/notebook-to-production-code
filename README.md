@@ -1,6 +1,6 @@
 # ML Notebook Refactoring: King County House Prices
 
-[![tests](https://github.com/sean-mas/ml-notebook-refactoring/actions/workflows/tests.yml/badge.svg)](https://github.com/sean-mas/ml-notebook-refactoring/actions/workflows/tests.yml)
+[![tests](https://github.com/sean-mas/notebook-to-production-code/actions/workflows/tests.yml/badge.svg)](https://github.com/sean-mas/notebook-to-production-code/actions/workflows/tests.yml)
 
 Built in the Spiced Academy AI Engineering bootcamp. The original notebook, the dataset and everything in [`course/`](course/) were provided by the course (© neuefische GmbH, MIT licence); everything else is the refactoring.
 
