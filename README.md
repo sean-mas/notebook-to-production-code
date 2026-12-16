@@ -13,7 +13,7 @@ The [original notebook](King-County.ipynb) analyzes King County house sales and 
 The repository holds **two independent Python projects**, each with its own dependencies, lock file and tests:
 
 ```
-ml-notebook-refactoring/
+notebook-to-production-code/
 ├── pyproject.toml, uv.lock      ┐
 ├── src/king_county/             │  1. The ML pipeline (pandas, scikit-learn)
 ├── tests/                       │     33 tests: uv run pytest
